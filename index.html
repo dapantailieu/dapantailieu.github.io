@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Đáp án sách Xác suất 10</title>
+<meta name="description" content="Trang tra đáp án cho học trò của sách xác suất lớp 10. Chọn chương, chọn bài, bấm số câu để xem đề bài, gợi dẫn, đáp số rồi lời giải đầy đủ có công thức và hình. Đầu trang nền đỏ với lưới số câu, phần lời giải nền trắng.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1415);--ink:light-dark(#1d1718,#f2eaea);--do:light-dark(#a3161c,#ff8d88);--dai:light-dark(#a3161c,#6d0f14);--vang:light-dark(#fff4c9,#3a3018);--ke:light-dark(#dccfcf,#4b3c3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+header{background:var(--dai);color:#fff;font-family:"Be Vietnam Pro",Arial,sans-serif;padding:28px max(16px,calc(50vw - 380px)) 32px}
+header p{margin:0}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.15;font-weight:800;margin:6px 0 22px;text-wrap:balance}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:8px;margin:8px 0 14px}
+#nut a{display:grid;place-items:center;height:56px;border-radius:10px;background:#fff;color:#8f1217;font-size:20px;font-weight:800;text-decoration:none}
+#nut a:hover{background:#fff4c9}
+#nut a[aria-current]{background:#ffd84a;color:#1d1718}
+header a.dong{color:#fff;display:inline-block;padding:10px 0;font-weight:600}
+main{padding:28px 16px 64px;max-width:792px;margin:auto}
+h2,h3,button,nav,.dap>span{font-family:"Be Vietnam Pro",Arial,sans-serif}
+h2{font-size:30px;line-height:1.2;color:var(--do);margin:0 0 14px}h2:focus{outline:0}
+h3{font-size:20px;color:var(--do);margin:28px 0 8px}
+p{margin:0 0 12px}
+.goi{background:var(--vang);border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.goi p{margin:0}
+button{font-size:16px;font-weight:600;min-height:48px;padding:0 20px;margin:0 8px 8px 0;border-radius:10px;border:2px solid var(--do);background:none;color:var(--do);cursor:pointer}
+button.chinh{background:var(--dai);border-color:var(--dai);color:#fff}
+:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+.de{border:1px solid var(--ke);border-top:4px solid var(--do);border-radius:0 0 10px 10px;padding:14px 16px 4px;margin:0 0 14px}
+.dap>span{flex:none}.dap{display:flex;align-items:center;gap:14px;font-size:24px;margin:12px 0}
+.dap>span{font-size:16px;font-weight:600}.dap p{margin:0}
+.canh{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:0 0 12px}
+.canh>div{flex:1 1 260px}
+.canh>div:has(img){flex:0 1 auto;max-width:100%}
+.khung{background:var(--vang);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+img{display:block;max-width:100%;height:auto;background:#fff;border-radius:6px}
+.cuon{overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid var(--ke);padding:8px 10px;text-align:left;white-space:nowrap}
+.katex{font-size:1.06em}.keo{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
+.katex-display{margin:0 0 12px;overflow-x:auto;overflow-y:hidden;padding:3px 0}
+/* công thức một dòng được phép xuống dòng */
+.katex-display:not(:has(.mtable,.fbox))>.katex{white-space:normal}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 7px}th{white-space:normal}}
+.nhanh{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.nhanh>div{flex:0 1 auto}.nhanh>div:last-child{flex:1 1 34%}.nhanh>div:has(>img){flex:0 0 40px}
+.nhanh .y{border:solid var(--do);border-width:0 2px;padding:2px 12px}.nhanh .y>div{padding:4px 0}.nhanh strong,.nhanh p{margin:0}.nhanh .y strong{font-weight:400}
+@media(max-width:600px){.nhanh{font-size:15px}.nhanh .y{padding:2px 8px}}
+td.dai,th.dai{white-space:normal;min-width:190px}
+.cuon p{margin:0 0 4px}
+ul{margin:0 0 12px;padding-left:22px}li p{margin:0 0 6px}
+.nhom{margin:14px 0 0;font-weight:600}
+#nut a.chu{grid-column:span 2;font-size:15px;text-align:center;padding:0 8px;line-height:1.2}
+#ds h2{font-size:22px;margin:32px 0 6px}#ds section:first-of-type h2{margin-top:8px}
+#ds ul{list-style:none;padding:0;margin:0}
+#ds a{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--ke);color:var(--ink);text-decoration:none;font-family:"Be Vietnam Pro",Arial,sans-serif;font-size:16px;line-height:1.45}
+#ds b{flex:none;width:6.6em;color:var(--do)}
+#ds a:hover span{text-decoration:underline}
+label{display:block;font-weight:600;margin-bottom:6px}
+input{width:100%;max-width:420px;height:48px;border:0;border-radius:10px;padding:0 14px;font:16px "Be Vietnam Pro",Arial,sans-serif;background:#fff;color:#1d1718}
+nav{display:flex;justify-content:space-between;gap:12px;margin-top:32px;border-top:1px solid var(--ke);padding-top:8px}
+nav a{color:var(--do);font-weight:600;padding:12px 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+</style></head><body>
+<header id="dau"><h1>Đáp án sách Xác suất 10</h1>
+<label for="tim">Tìm bài</label><input id="tim" type="search" placeholder="Ví dụ: XS16 hoặc Bayes" autocomplete="off"></header>
+<main id="ds"><section><h2>Chương 1. Đếm là một nghệ thuật</h2><ul><li><a href="#xs1"><b>XS1</b><span>Quy tắc cộng, quy tắc nhân, chia trường hợp</span></a></li><li><a href="#xs1-1"><b>XS1.1</b><span>Số lượng ước số của một số nguyên dương</span></a></li><li><a href="#xs1-2"><b>XS1.2</b><span>Đếm hình trong lưới</span></a></li><li><a href="#xs1-3"><b>XS1.3</b><span>Số bội của p trong tập {1; 2; …; n}</span></a></li><li><a href="#xs2"><b>XS2</b><span>Sơ đồ Venn</span></a></li></ul></section>
+<section><h2>Chương 2. Hoán vị, chỉnh hợp, tổ hợp</h2><ul><li><a href="#xs3"><b>XS3</b><span>Hoán vị, hoán vị sai chỗ</span></a></li><li><a href="#xs4"><b>XS4</b><span>Chỉnh hợp, tổ hợp</span></a></li><li><a href="#xs4-bo-tro"><b>XS4 bổ trợ</b><span>Sắp xếp thứ tự các chữ số</span></a></li><li><a href="#xs5"><b>XS5</b><span>Phương pháp đếm phần bù</span></a></li><li><a href="#xs5-bo-tro"><b>XS5 bổ trợ</b><span>12 câu đếm phần bù</span></a></li><li><a href="#xs6"><b>XS6</b><span>Quy trình đếm, lùa cừu vào chuồng</span></a></li><li><a href="#xs7"><b>XS7</b><span>Phương pháp bó phần tử</span></a></li><li><a href="#xs8"><b>XS8</b><span>Hoán vị lặp</span></a></li><li><a href="#xs8-bo-tro"><b>XS8 bổ trợ</b><span>Hoán vị lặp cơ bản</span></a></li><li><a href="#xs9"><b>XS9</b><span>Hoán vị vòng tròn, hoán vị đối xứng</span></a></li><li><a href="#xs10"><b>XS10</b><span>Nhị thức Newton</span></a></li></ul></section>
+<section><h2>Chương 3. Từ bài toán đếm đến xác suất cơ bản</h2><ul><li><a href="#xs11"><b>XS11</b><span>Tính xác suất bằng cách đếm các kết quả đồng khả năng</span></a></li><li><a href="#xs12"><b>XS12</b><span>Xác suất có ràng buộc về số lượng mỗi nhóm</span></a></li></ul></section>
+<section><h2>Chương 4. Các quy tắc tính xác suất</h2><ul><li><a href="#xs13"><b>XS13</b><span>Quy tắc cộng và quy tắc nhân xác suất</span></a></li><li><a href="#xs14"><b>XS14</b><span>Phương pháp thay đổi phép thử</span></a></li></ul></section>
+<section><h2>Chương 5. Xác suất có điều kiện</h2><ul><li><a href="#xs15"><b>XS15</b><span>Xác suất có điều kiện</span></a></li><li><a href="#xs16"><b>XS16</b><span>Công thức xác suất toàn phần, công thức Bayes</span></a></li><li><a href="#xs17"><b>XS17</b><span>Phép toán trên các biến cố</span></a></li><li><a href="#xs18"><b>XS18</b><span>Bài toán di chuyển đồ vật</span></a></li></ul></section>
+<section><h2>Chương 6. Phân phối xác suất</h2><ul><li><a href="#xs19"><b>XS19</b><span>Biến ngẫu nhiên rời rạc và các số đặc trưng</span></a></li><li><a href="#xs20"><b>XS20</b><span>Phép thử lặp và công thức Bernoulli</span></a></li></ul></section>
+<section><h2>Chương 7. Một số chuyên đề mở rộng</h2><ul><li><a href="#xs21"><b>XS21</b><span>Tính số phần tử qua dữ kiện xác suất</span></a></li><li><a href="#xs22"><b>XS22</b><span>Tổ hợp xác suất trong đa giác</span></a></li><li><a href="#xs23"><b>XS23</b><span>Tổ hợp xác suất trong các mô hình hình học</span></a></li><li><a href="#xs24"><b>XS24</b><span>Nguyên lý bao hàm loại trừ</span></a></li><li><a href="#xs24-bo-tro"><b>XS24 bổ trợ</b><span>Nguyên lý bù trừ và bài toán xếp bóng vào hộp</span></a></li><li><a href="#xs25"><b>XS25</b><span>Sắp xếp vị trí, vách ngăn</span></a></li><li><a href="#xs26"><b>XS26</b><span>Bài toán cấu tạo số</span></a></li><li><a href="#xs27"><b>XS27</b><span>Số đầu tiên khác 0</span></a></li><li><a href="#xs28"><b>XS28</b><span>Bài toán chia kẹo Euler</span></a></li><li><a href="#xs28-bo-tro"><b>XS28 bổ trợ</b><span>Nền tảng của bài toán chia kẹo</span></a></li><li><a href="#xs29"><b>XS29</b><span>Tính phân biệt các đồ vật</span></a></li><li><a href="#xs30"><b>XS30</b><span>Đếm số đường đi trong lưới ô vuông, thuật toán vết dầu loang</span></a></li><li><a href="#xs31"><b>XS31</b><span>Quy hoạch động</span></a></li><li><a href="#xs32"><b>XS32</b><span>Bài toán tô màu</span></a></li><li><a href="#xs33"><b>XS33</b><span>Phương pháp tạo phương trình xác suất</span></a></li></ul></section>
+<section><h2>Chương 8. Bổ trợ các chuyên đề nâng cao</h2><ul><li><a href="#xs34"><b>XS34</b><span>Xác suất tiên nghiệm, hậu nghiệm</span></a></li><li><a href="#xs35"><b>XS35</b><span>Phân phối đồ vật vào lưới ô vuông 3×3</span></a></li><li><a href="#xs36"><b>XS36</b><span>Kĩ năng chọn đại diện ảo</span></a></li></ul></section>
+<p id="khong" hidden>Không có bài nào khớp. Thử gõ mã bài như XS5.</p></main>
+<header id="daubai" hidden></header>
+<main id="bai" hidden></main>
+<script>
+{
+const $=i=>document.getElementById(i),ds=$('ds'),dau=$('dau'),daubai=$('daubai'),khung=$('bai');
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const maBai=[...ds.querySelectorAll('a')].map(a=>a.hash.slice(1)).sort((a,b)=>b.length-a.length);
+const nho={};let dang=null,luot=0;
+// Công thức dài hơn màn hình: thu nhỏ vừa phải, còn dài thì cuộn ngang
+const vua=a=>a.querySelectorAll('.katex-display,p>.katex,li>.katex').forEach(d=>{
+  const trong=d.matches('.katex'),k=trong?d:d.firstElementChild,r=trong?d.parentElement:d;
+  if(!r.clientWidth||(!trong&&!d.querySelector('.mtable,.fbox')))return;
+  k.style.fontSize='';
+  const w=trong?Math.max(0,...[...k.querySelectorAll('.base')].map(b=>b.offsetWidth)):r.scrollWidth;
+  if(w>r.clientWidth){k.style.fontSize=Math.max(.74,1.06*r.clientWidth/w-.01)+'em';if(trong)k.classList.toggle('keo',Math.max(...[...k.querySelectorAll('.base')].map(b=>b.offsetWidth))>r.clientWidth)}
+});
+const mo=(ten,co)=>{
+  khung.querySelector('.'+ten).hidden=!co;
+  const b=khung.querySelector(`[data-mo=${ten}]`);
+  b.setAttribute('aria-expanded',co);
+  b.textContent=(co?'Ẩn ':'Xem ')+(ten==='dap'?'đáp số':'lời giải');
+  if(co)vua(khung);
+};
+const oNut=(ma,b,i)=>{
+  const nhom=[['Ví dụ',/^Ví dụ (\d[\d.]*)$/],['Câu',/^Câu (\d[\d.]*)$/]];let h='',truoc=null;
+  for(const c of b.cau){
+    const n=nhom.find(x=>x[1].test(c.ten)),t=n?n[0]:/^Ví dụ/.test(c.ten)?'Ví dụ':/^Câu/.test(c.ten)?'Câu':'Bài khác';
+    if(t!==truoc){h+=(truoc?'</div>':'')+`<p class="nhom">${t}</p><div class="luoi">`;truoc=t}
+    h+=`<a href="#${ma}-${c.id}"${c.id===i?' aria-current="true"':''} aria-label="${esc(c.ten)}"${n?'':' class="chu"'}>${esc(n?c.ten.match(n[1])[1]:c.ten)}</a>`;
+  }
+  return h+'</div>';
+};
+const ve=(ma,b,i)=>{
+  daubai.innerHTML=`<a class="dong" href="#tat-ca">← Tất cả bài</a><p>Chương ${b.chuong} · ${esc(b.ma)}</p><h1>${esc(b.ten)}</h1><p>Bấm số câu cần tra</p><div id="nut">${oNut(ma,b,i)}</div>${b.kienThuc?`<a class="dong" href="#${ma}-kien-thuc">Kiến thức cần nhớ</a>`:''}`;
+  document.title=b.ma+' · Đáp án sách Xác suất 10';
+  const k=b.cau.findIndex(c=>c.id===i),c=b.cau[k];
+  if(c){
+    const l=(x,t)=>x?`<a href="#${ma}-${x.id}">${t(esc(x.ten))}</a>`:'<span></span>';
+    khung.innerHTML=`<h2 tabindex="-1">${esc(c.ten)}</h2>${c.de}<div class="goi">${c.goi}</div>`
+      +(c.dap?'<button type="button" aria-expanded="false" data-mo="dap">Xem đáp số</button>':'')
+      +'<button type="button" class="chinh" aria-expanded="false" data-mo="giai">Xem lời giải</button>'
+      +(c.dap?`<div class="dap" hidden><span>Đáp số</span>${c.dap}</div>`:'')
+      +`<div class="giai" hidden><h3>Lời giải</h3>${c.giai}</div>`
+      +`<nav aria-label="Chuyển câu">${l(b.cau[k-1],t=>'← '+t)}<a href="#${ma}">Danh sách câu</a>${l(b.cau[k+1],t=>t+' →')}</nav>`;
+  }else if(i==='kien-thuc'&&b.kienThuc)khung.innerHTML=`<h2 tabindex="-1">Kiến thức cần nhớ</h2><div>${b.kienThuc}</div>`;
+  else khung.innerHTML='<p>Chọn một câu ở trên. Đọc gợi dẫn và thử làm lại trước, rồi mới mở đáp số hoặc lời giải.</p>';
+  vua(khung);
+  const h=khung.querySelector('h2');
+  if(h){h.focus({preventScroll:true});h.scrollIntoView({block:'start'})}else scrollTo(0,0);
+};
+const di=async()=>{
+  const h=location.hash.slice(1),ma=maBai.find(m=>h===m||h.startsWith(m+'-')),t=++luot;
+  dau.hidden=ds.hidden=!!ma;daubai.hidden=khung.hidden=!ma;
+  if(!ma){document.title='Đáp án sách Xác suất 10';dang=null;if(h)scrollTo(0,0);return}
+  if(!nho[ma]){
+    daubai.innerHTML='<a class="dong" href="#tat-ca">← Tất cả bài</a>';khung.innerHTML='<p role="status">Đang mở bài…</p>';
+    try{const r=await fetch(`bai/${ma}.json`);if(!r.ok)throw 0;nho[ma]=await r.json()}
+    catch{if(t===luot)khung.innerHTML='<p>Chưa mở được bài này. Kiểm tra mạng rồi thử lại.</p><button type="button" class="chinh" data-lai>Thử lại</button>';return}
+    if(t!==luot)return;
+  }
+  dang=ma;ve(ma,nho[ma],h.slice(ma.length+1));
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-mo]');
+  if(b)mo(b.dataset.mo,b.getAttribute('aria-expanded')!=='true');
+  if(e.target.closest('[data-lai]'))di();
+});
+const phang=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+$('tim').addEventListener('input',e=>{
+  const q=phang(e.target.value).trim();let co=0;
+  ds.querySelectorAll('section').forEach(s=>{let n=0;s.querySelectorAll('li').forEach(l=>{l.hidden=!phang(l.textContent.replace(/^(XS[\d.]+( bổ trợ)?)/,'$1 ')).includes(q);n+=!l.hidden});s.hidden=!n;co+=n});
+  $('khong').hidden=!!co;
+});
+addEventListener('hashchange',di);
+addEventListener('resize',()=>khung.hidden||vua(khung));
+di();
+}
+</script></body></html>

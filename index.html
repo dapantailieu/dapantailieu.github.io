@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
-<title>Đáp án sách Xác suất 10</title>
+<title>Đáp án Toán 10</title>
 <meta name="description" content="Trang tự kiểm tra đáp án, mở bằng mã của giáo viên."><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.11/katex.min.css">
@@ -52,7 +52,8 @@ th,td{border:1px solid var(--ke);padding:8px 10px;text-align:left;white-space:no
 td.dai,th.dai{white-space:normal;min-width:190px}
 .cuon p{margin:0 0 4px}
 ul{margin:0 0 12px;padding-left:22px}li p{margin:0 0 6px}
-.nhom{margin:14px 0 0;font-weight:600}
+.nhom{margin:14px 0 0;font-weight:600}summary.nhom{cursor:pointer;min-height:44px;padding:9px 0}.dang{font-weight:600}
+#ds h2+ul{margin:0}
 #nut a.chu{grid-column:span 2;font-size:15px;text-align:center;padding:0 8px;line-height:1.2}
 #ds h2{font-size:22px;margin:32px 0 6px}#ds section:first-of-type h2{margin-top:8px}
 #ds ul{list-style:none;padding:0;margin:0}
@@ -65,7 +66,7 @@ nav{display:flex;justify-content:space-between;gap:12px;margin-top:32px;border-t
 nav a{color:var(--do);font-weight:600;padding:12px 0;text-decoration:none}
 nav a:hover{text-decoration:underline}
 </style></head><body>
-<header id="dau"><h1>Đáp án sách Xác suất 10</h1>
+<header id="dau"><h1>Đáp án Toán 10</h1>
 <div id="otim" hidden><label for="tim">Tìm bài</label><input id="tim" type="search" placeholder="Ví dụ: XS16 hoặc Bayes" autocomplete="off"></div></header>
 <main id="ds"><p id="bao" role="status"></p><div id="muc"></div><p id="khong" hidden>Không có bài nào khớp. Thử gõ mã bài như XS5.</p></main>
 <header id="daubai" hidden></header>
@@ -106,21 +107,22 @@ const mo=(ten,co)=>{
   if(co)vua(khung);
 };
 const oNut=(ma,b,i)=>{
-  const nhom=[['Ví dụ',/^Ví dụ (\d[\d.]*)$/],['Câu',/^Câu (\d[\d.]*)$/]];let h='',truoc=null;
+  const nhieu=b.cau.length>60,nhom=[['Bài tập tự luyện',/^Bài (\d+\.\d+)$/],['Ví dụ',/^Ví dụ (\d[\d.]*)$/],['Câu',/^Câu (\d[\d.]*)$/]];let h='',truoc=null;
   for(const c of b.cau){
     const n=nhom.find(x=>x[1].test(c.ten)),t=n?n[0]:/^Ví dụ/.test(c.ten)?'Ví dụ':/^Câu/.test(c.ten)?'Câu':'Bài khác';
-    if(t!==truoc){h+=(truoc?'</div>':'')+`<p class="nhom">${t}</p><div class="luoi">`;truoc=t}
+    if(t!==truoc){const o=nhieu&&(b.cau.find(y=>y.id===i)?n&&n[1].test(b.cau.find(y=>y.id===i).ten):!truoc);
+      h+=(truoc?'</div>'+(nhieu?'</details>':''):'')+(nhieu?`<details${o?' open':''}><summary class="nhom">${t} (${b.cau.filter(y=>n&&n[1].test(y.ten)).length} câu)</summary>`:`<p class="nhom">${t}</p>`)+'<div class="luoi">';truoc=t}
     h+=`<a href="#${ma}-${c.id}"${c.id===i?' aria-current="true"':''} aria-label="${esc(c.ten)}"${n?'':' class="chu"'}>${esc(n?c.ten.match(n[1])[1]:c.ten)}</a>`;
   }
-  return h+'</div>';
+  return h+'</div>'+(nhieu?'</details>':'');
 };
 const ve=(ma,b,i)=>{
   daubai.innerHTML=`${tong?`<a class="dong" href="#${tong}">← Tất cả bài</a>`:''}<p>Chương ${b.chuong} · ${esc(b.ma)}</p><h1>${esc(b.ten)}</h1><p>Bấm số câu cần tra</p><div id="nut">${oNut(ma,b,i)}</div>${b.kienThuc?`<a class="dong" href="#${ma}-kien-thuc">Kiến thức cần nhớ</a>`:''}`;
-  document.title=b.ma+' · Đáp án sách Xác suất 10';
+  document.title=b.ma+' · Đáp án '+(b.sach||'sách Xác suất 10');
   const k=b.cau.findIndex(c=>c.id===i),c=b.cau[k];
   if(c){
     const l=(x,t)=>x?`<a href="#${ma}-${x.id}">${t(esc(x.ten))}</a>`:'<span></span>';
-    khung.innerHTML=`<h2 tabindex="-1">${esc(c.ten)}</h2>${c.de}<div class="goi">${c.goi}</div>`
+    khung.innerHTML=`<h2 tabindex="-1">${esc(c.ten)}</h2>${c.dang?`<p class="dang">${c.dang}</p>`:''}${c.de}<div class="goi">${c.goi}</div>`
       +(c.dap?'<button type="button" aria-expanded="false" data-mo="dap">Xem đáp số</button>':'')
       +'<button type="button" class="chinh" aria-expanded="false" data-mo="giai">Xem lời giải</button>'
       +(c.dap?`<div class="dap" hidden><span>Đáp số</span>${c.dap}</div>`:'')
@@ -135,7 +137,7 @@ const ve=(ma,b,i)=>{
 const di=async()=>{
   const h=location.hash.slice(1),x=h.match(/^([a-z0-9-]+)\.([a-z0-9]+)(?:-(.+))?$/),t=++luot;
   const trang=co=>{dau.hidden=ds.hidden=co;daubai.hidden=khung.hidden=!co};
-  const bao=(s,lai)=>{trang(false);document.title='Đáp án sách Xác suất 10';$('otim').hidden=$('muc').hidden=true;$('khong').hidden=true;$('bao').hidden=false;$('bao').innerHTML=s+(lai?'<br><br><button type="button" class="chinh" data-lai>Thử lại</button>':'')};
+  const bao=(s,lai)=>{trang(false);document.title='Đáp án Toán 10';$('otim').hidden=$('muc').hidden=true;$('khong').hidden=true;$('bao').hidden=false;$('bao').innerHTML=s+(lai?'<br><br><button type="button" class="chinh" data-lai>Thử lại</button>':'')};
   if(!x)return bao('Mỗi bài có một mã riêng. Làm bài xong, nộp cho giáo viên rồi quét mã giáo viên gửi để mở đáp án của bài đó.');
   const [,ma,khoa,cau]=x,id=ma+'.'+khoa;
   if(!nho[id]){
@@ -144,7 +146,7 @@ const di=async()=>{
     if(t!==luot)return;
   }
   if(ma==='tat-ca'){
-    tong=id;trang(false);document.title='Đáp án sách Xác suất 10';$('bao').hidden=true;$('otim').hidden=$('muc').hidden=false;
+    tong=id;trang(false);document.title='Đáp án Toán 10';$('bao').hidden=true;$('otim').hidden=$('muc').hidden=false;
     if(!$('muc').innerHTML)$('muc').innerHTML=nho[id].mucLuc;scrollTo(0,0);return;
   }
   trang(true);ve(id,nho[id],cau||'');
@@ -157,7 +159,7 @@ document.addEventListener('click',e=>{
 const phang=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 $('tim').addEventListener('input',e=>{
   const q=phang(e.target.value).trim();let co=0;
-  ds.querySelectorAll('section').forEach(s=>{let n=0;s.querySelectorAll('li').forEach(l=>{l.hidden=!phang(l.textContent.replace(/^(XS[\d.]+( bổ trợ)?)/,'$1 ')).includes(q);n+=!l.hidden});s.hidden=!n;co+=n});
+  ds.querySelectorAll('section').forEach(s=>{let n=0;s.querySelectorAll('li').forEach(l=>{l.hidden=!phang([...l.querySelectorAll('b,span')].map(x=>x.textContent).join(' ')).includes(q);n+=!l.hidden});s.hidden=!n;co+=n});
   $('khong').hidden=!!co;
 });
 addEventListener('hashchange',di);
